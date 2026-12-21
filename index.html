@@ -3,145 +3,235 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Euan Mutch | Personal Trainer & Fitness Specialist</title>
+    <title>Euan Mutch | Personal Trainer & Recovery Specialist</title>
+    <meta name="description" content="Euan Mutch - Qualified Personal Trainer in Livingston, Scotland. Specializing in Drug & Alcohol Recovery Fitness, Older Adults, Brain Health, and Exercise Referral. Level 3 Diploma.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
     <style>
         :root {
-            --primary: #000000;
-            --accent: #ffffff;
-            --highlight: #4A90E2;
-            --bg: #f8f9fa;
-            --text: #222;
+            --black: #0a0a0a;
+            --white: #ffffff;
+            --gray: #f5f5f5;
+            --dark-gray: #1a1a1a;
+            --accent: #00c2ff;
+            --accent-dark: #0099cc;
         }
         * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; color: var(--text); background: var(--bg); line-height: 1.6; }
-        header { background: var(--primary); color: var(--accent); padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 100; }
-        header h1 { font-size: 1.5rem; letter-spacing: 1px; }
-        nav a { color: var(--accent); text-decoration: none; margin-left: 1.5rem; font-weight: 500; }
-        nav a:hover { color: var(--highlight); }
-        .hero { background: linear-gradient(135deg, #000 0%, #1a1a1a 100%); color: white; text-align: center; padding: 6rem 5% 4rem; position: relative; }
-        .hero h2 { font-size: 3.5rem; margin-bottom: 0.5rem; font-weight: 800; text-transform: uppercase; }
-        .hero .tagline { font-size: 1.4rem; margin-bottom: 1rem; opacity: 0.9; }
-        .hero p { max-width: 700px; margin: 0 auto 2rem; font-size: 1.1rem; }
-        .btn { display: inline-block; background: var(--highlight); color: white; padding: 0.8rem 2rem; text-decoration: none; border-radius: 30px; font-weight: bold; transition: transform 0.2s; }
-        .btn:hover { transform: translateY(-2px); }
-        section { padding: 4rem 5%; max-width: 1200px; margin: 0 auto; }
-        h3 { font-size: 2.2rem; margin-bottom: 1.5rem; text-align: center; color: var(--primary); }
-        .about, .quals, .specializations, .content, .contact { background: white; border-radius: 12px; padding: 2rem; margin-bottom: 2rem; box-shadow: 0 4px 15px rgba(0,0,0,0.08); }
-        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; }
-        .card { background: #f1f3f5; padding: 1.5rem; border-radius: 8px; border-left: 4px solid var(--highlight); }
-        .card h4 { margin-bottom: 0.5rem; color: var(--primary); }
-        .images { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; }
-        .images img { max-width: 100%; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
-        footer { background: var(--primary); color: var(--accent); text-align: center; padding: 2rem; }
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Inter', sans-serif; color: var(--black); background: var(--white); line-height: 1.7; }
+        header {
+            background: rgba(10,10,10,0.95);
+            backdrop-filter: blur(10px);
+            color: var(--white);
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            top: 0; width: 100%;
+            z-index: 1000;
+            border-bottom: 1px solid #222;
+        }
+        .logo { font-family: 'Oswald', sans-serif; font-size: 1.4rem; letter-spacing: 2px; font-weight: 700; }
+        nav a { color: var(--white); text-decoration: none; margin-left: 2rem; font-weight: 500; font-size: 0.95rem; transition: color 0.3s; }
+        nav a:hover { color: var(--accent); }
+        .hero {
+            background: linear-gradient(135deg, #000000 0%, #111111 50%, #0a0a0a 100%);
+            color: var(--white);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            text-align: center;
+            padding: 8rem 5% 4rem;
+            position: relative;
+        }
+        .hero h1 {
+            font-family: 'Oswald', sans-serif;
+            font-size: clamp(2.8rem, 8vw, 5.5rem);
+            font-weight: 700;
+            letter-spacing: 3px;
+            line-height: 1.1;
+            margin-bottom: 1rem;
+        }
+        .hero .tagline {
+            font-size: 1.5rem;
+            color: var(--accent);
+            margin-bottom: 1.5rem;
+            font-weight: 500;
+        }
+        .hero p {
+            max-width: 650px;
+            margin: 0 auto 2.5rem;
+            font-size: 1.15rem;
+            opacity: 0.9;
+        }
+        .btn {
+            display: inline-block;
+            background: var(--accent);
+            color: var(--black);
+            padding: 1rem 2.5rem;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 1.05rem;
+            transition: all 0.3s;
+            box-shadow: 0 4px 15px rgba(0,194,255,0.3);
+        }
+        .btn:hover { background: var(--accent-dark); color: var(--white); transform: translateY(-3px); }
+        section { padding: 6rem 5%; max-width: 1200px; margin: 0 auto; }
+        h2 {
+            font-family: 'Oswald', sans-serif;
+            font-size: 2.8rem;
+            text-align: center;
+            margin-bottom: 3rem;
+            letter-spacing: 1px;
+            position: relative;
+        }
+        h2::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 4px;
+            background: var(--accent);
+            margin: 1rem auto 0;
+            border-radius: 2px;
+        }
+        .about p { font-size: 1.1rem; margin-bottom: 1.2rem; text-align: center; max-width: 800px; margin-left: auto; margin-right: auto; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; }
+        .card {
+            background: var(--gray);
+            padding: 2rem;
+            border-radius: 16px;
+            transition: transform 0.3s, box-shadow 0.3s;
+            border: 1px solid #eee;
+        }
+        .card:hover { transform: translateY(-8px); box-shadow: 0 15px 30px rgba(0,0,0,0.1); }
+        .card h3 { font-size: 1.3rem; margin-bottom: 0.8rem; color: var(--black); }
+        .card .date { color: var(--accent); font-weight: 600; font-size: 0.9rem; margin-bottom: 0.5rem; }
+        .specializations .card { background: linear-gradient(135deg, #111 0%, #1a1a1a 100%); color: var(--white); }
+        .specializations .card h3 { color: var(--accent); }
+        .resources { text-align: center; }
+        .resources p { margin-bottom: 2rem; }
+        .contact { background: var(--dark-gray); color: var(--white); border-radius: 20px; padding: 4rem; text-align: center; }
+        .contact h2 { color: var(--white); }
+        .contact h2::after { background: var(--accent); }
+        footer { background: var(--black); color: var(--white); text-align: center; padding: 2.5rem; font-size: 0.9rem; }
+        .badge { display: inline-block; background: var(--accent); color: var(--black); padding: 0.3rem 0.8rem; border-radius: 20px; font-size: 0.75rem; font-weight: 700; margin-left: 0.5rem; }
         @media (max-width: 768px) {
-            .hero h2 { font-size: 2.2rem; }
-            header { flex-direction: column; }
+            header { flex-direction: column; padding: 1rem; }
             nav { margin-top: 1rem; }
+            nav a { margin: 0 0.8rem; }
+            .hero { padding-top: 10rem; }
+            section { padding: 4rem 1.5rem; }
         }
     </style>
 </head>
 <body>
     <header>
-        <h1>EUAN MUTCH</h1>
+        <div class="logo">EUAN MUTCH</div>
         <nav>
             <a href="#about">About</a>
             <a href="#qualifications">Qualifications</a>
             <a href="#specializations">Specializations</a>
-            <a href="#content">Resources</a>
+            <a href="#resources">Resources</a>
             <a href="#contact">Contact</a>
         </nav>
     </header>
 
     <section class="hero">
-        <h2>New Mindset. New Journey.</h2>
-        <p class="tagline">Stronger Together</p>
-        <p>Certified Personal Trainer & Fitness Specialist based in Livingston, Scotland. Helping people build sustainable fitness through recovery, cognitive health, and lifelong movement.</p>
-        <a href="#contact" class="btn">Work With Me</a>
-        <div style="margin-top: 2rem;">
-            <img src="images/10k-followers.png" alt="10k Followers Milestone" style="max-width: 300px; border-radius: 12px;">
+        <div>
+            <h1>NEW MINDSET<br>NEW POWER</h1>
+            <p class="tagline">Stronger Together</p>
+            <p>Qualified Personal Trainer & Fitness Specialist based in Livingston, Scotland. Helping people rebuild strength, confidence, and health through evidence-based training — especially in recovery, older adults, and brain health.</p>
+            <a href="#contact" class="btn">Start Your Journey</a>
         </div>
     </section>
 
-    <section id="about" class="about">
-        <h3>About Euan</h3>
-        <p>I'm Euan Mutch, a fully qualified and insured Personal Trainer with a passion for making fitness accessible, especially for those on recovery journeys, older adults, and anyone looking to improve brain health and overall wellbeing.</p>
-        <p style="margin-top: 1rem;">With a Level 3 Diploma in Personal Training and specialized certifications in Exercise Referral, Drug & Alcohol Recovery Fitness, Older Adults & Exercise, and Brain Health & Cognition, I combine evidence-based training with practical, sustainable approaches.</p>
-        <p style="margin-top: 1rem;">Fully insured with £2,000,000 Public & Teacher Liability cover. Proud to have reached 10,000 followers – thank you for being part of the journey!</p>
+    <section id="about">
+        <h2>About Euan</h2>
+        <div class="about">
+            <p>I'm Euan Mutch, a fully qualified and insured Personal Trainer with a deep commitment to making fitness accessible and transformative.</p>
+            <p>Whether you're navigating recovery from drug or alcohol challenges, looking to stay strong and independent as an older adult, supporting your brain health, or simply ready to build sustainable fitness habits — I provide practical, evidence-based guidance tailored to your life.</p>
+            <p>Based in Livingston (EH54), fully insured with £2 million public and teacher liability cover, and continuously developing through advanced CPD. Proud to have reached 10,000 followers on the journey so far.</p>
+        </div>
     </section>
 
-    <section id="qualifications" class="quals">
-        <h3>Qualifications & Credentials</h3>
+    <section id="qualifications">
+        <h2>Qualifications & Credentials</h2>
         <div class="grid">
             <div class="card">
-                <h4>Level 3 Diploma Practitioner in Personal Training (RQF)</h4>
-                <p>Focus Awards • Awarded 21 July 2025 • PureGym Personal Training Academy<br>Certificate No: RQF109062</p>
+                <div class="date">21 July 2025</div>
+                <h3>Level 3 Diploma Practitioner in Personal Training (RQF)</h3>
+                <p>Focus Awards • PureGym Personal Training Academy<br>Certificate: RQF109062</p>
             </div>
             <div class="card">
-                <h4>Level 3 Diploma in Exercise Referral</h4>
-                <p>The Fitness Group Education • Certificate of Achievement</p>
+                <div class="date">2024</div>
+                <h3>Level 3 Diploma in Exercise Referral</h3>
+                <p>The Fitness Group Education<br>Certificate of Achievement</p>
             </div>
             <div class="card">
-                <h4>Drug and Alcohol Recovery Fitness Specialist</h4>
-                <p>FitPro • 16 October 2025 • 6 CIMSPA CPD Points</p>
+                <div class="date">16 October 2025</div>
+                <h3>Drug and Alcohol Recovery Fitness Specialist <span class="badge">6 CPD</span></h3>
+                <p>FitPro • CIMSPA Education Partner</p>
             </div>
             <div class="card">
-                <h4>Older Adults & Exercise</h4>
-                <p>FitPro • 22 April 2026 • 3 CIMSPA CPD Points (Endorsed)</p>
+                <div class="date">22 April 2026</div>
+                <h3>Older Adults & Exercise <span class="badge">3 CPD</span></h3>
+                <p>FitPro • CIMSPA Endorsed</p>
             </div>
             <div class="card">
-                <h4>Exercise, Brain Health and Cognition</h4>
-                <p>FitPro • 03 February 2026 • 2 CIMSPA CPD Points</p>
+                <div class="date">03 February 2026</div>
+                <h3>Exercise, Brain Health and Cognition <span class="badge">2 CPD</span></h3>
+                <p>FitPro • CIMSPA Education Partner</p>
             </div>
             <div class="card">
-                <h4>Professional Insurance</h4>
-                <p>Instructor Public & Teacher Liability<br>£2,000,000 limit • Valid Aug 2025 – Aug 2026<br>Policy: FP44392861</p>
+                <div class="date">Aug 2025 – Aug 2026</div>
+                <h3>Professional Insurance</h3>
+                <p>£2,000,000 Public & Teacher Liability<br>Policy FP44392861 • Fitness Instructor</p>
             </div>
         </div>
     </section>
 
     <section id="specializations" class="specializations">
-        <h3>Specializations</h3>
+        <h2>Specializations</h2>
         <div class="grid">
             <div class="card">
-                <h4>Drug & Alcohol Recovery Fitness</h4>
-                <p>Supportive training designed to aid physical and mental recovery, building strength and healthy habits.</p>
+                <h3>Drug & Alcohol Recovery Fitness</h3>
+                <p>Structured, supportive training to rebuild physical strength, improve mental wellbeing, and establish healthy daily routines during recovery.</p>
             </div>
             <div class="card">
-                <h4>Older Adults Exercise</h4>
-                <p>Safe, effective programmes focused on mobility, strength, balance, and independence.</p>
+                <h3>Older Adults & Exercise</h3>
+                <p>Safe, progressive programmes focusing on strength, balance, mobility, and independence to support healthy ageing.</p>
             </div>
             <div class="card">
-                <h4>Brain Health & Cognition</h4>
-                <p>Exercise strategies that support cognitive function, mood, and long-term brain health.</p>
+                <h3>Brain Health & Cognition</h3>
+                <p>Exercise protocols designed to support cognitive function, mood regulation, and long-term brain health.</p>
             </div>
             <div class="card">
-                <h4>Exercise Referral & General PT</h4>
-                <p>Evidence-based personal training for all goals – from beginner to advanced.</p>
+                <h3>Exercise Referral & General PT</h3>
+                <p>Evidence-based personal training for all goals — from beginners building foundations to those with specific health referrals.</p>
             </div>
         </div>
     </section>
 
-    <section id="content" class="content">
-        <h3>Educational Resources</h3>
-        <p style="text-align: center; margin-bottom: 1.5rem;">Examples of practical fitness and nutrition education I share:</p>
-        <div class="images">
-            <img src="images/stay-in-shape.png" alt="How to Stay in Shape When You're Busy" style="max-width: 45%;">
-            <img src="images/overeat-junk.png" alt="Why It's So Easy to Overeat Junk Food" style="max-width: 45%;">
-        </div>
+    <section id="resources" class="resources">
+        <h2>Educational Resources</h2>
+        <p>I believe in empowering people with practical knowledge. Here are examples of the kind of clear, actionable education I share on nutrition and staying consistent with fitness.</p>
+        <p style="font-style: italic; color: #555;">(Infographics on managing overeating and minimalist workouts for busy schedules available on request or social channels)</p>
     </section>
 
-    <section id="contact" class="contact">
-        <h3>Get in Touch</h3>
-        <p style="text-align: center; font-size: 1.2rem;">Based in Livingston, Scotland (EH54).</p>
-        <p style="text-align: center; margin-top: 1rem;">Fully insured and ready to help you build a stronger, healthier version of yourself.</p>
-        <p style="text-align: center; margin-top: 2rem; font-weight: bold;">New Mindset. New Journey. Stronger Together.</p>
-        <div style="text-align: center; margin-top: 2rem;">
-            <a href="mailto:contact@euanmutch.fitness" class="btn">Email Me</a>
+    <section id="contact">
+        <div class="contact">
+            <h2>Ready to Get Stronger?</h2>
+            <p style="font-size: 1.2rem; margin-bottom: 2rem;">Based in Livingston, Scotland.<br>Fully qualified, insured, and ready to support your goals.</p>
+            <p style="margin-bottom: 2.5rem;">New Mindset. New Power. Stronger Together.</p>
+            <a href="mailto:euan@newmindsetnewpower.com" class="btn">Get in Touch</a>
         </div>
     </section>
 
     <footer>
-        <p>&copy; 2026 Euan Mutch. All rights reserved. | Personal Trainer | Livingston, UK</p>
+        <p>&copy; 2026 Euan Mutch. All rights reserved.<br>Personal Trainer | Recovery Specialist | Livingston, UK</p>
     </footer>
 </body>
 </html>
