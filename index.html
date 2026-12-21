@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Euan Mutch | Personal Trainer & Fitness Specialist</title>
+    <style>
+        :root {
+            --primary: #000000;
+            --accent: #ffffff;
+            --highlight: #4A90E2;
+            --bg: #f8f9fa;
+            --text: #222;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; color: var(--text); background: var(--bg); line-height: 1.6; }
+        header { background: var(--primary); color: var(--accent); padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 100; }
+        header h1 { font-size: 1.5rem; letter-spacing: 1px; }
+        nav a { color: var(--accent); text-decoration: none; margin-left: 1.5rem; font-weight: 500; }
+        nav a:hover { color: var(--highlight); }
+        .hero { background: linear-gradient(135deg, #000 0%, #1a1a1a 100%); color: white; text-align: center; padding: 6rem 5% 4rem; position: relative; }
+        .hero h2 { font-size: 3.5rem; margin-bottom: 0.5rem; font-weight: 800; text-transform: uppercase; }
+        .hero .tagline { font-size: 1.4rem; margin-bottom: 1rem; opacity: 0.9; }
+        .hero p { max-width: 700px; margin: 0 auto 2rem; font-size: 1.1rem; }
+        .btn { display: inline-block; background: var(--highlight); color: white; padding: 0.8rem 2rem; text-decoration: none; border-radius: 30px; font-weight: bold; transition: transform 0.2s; }
+        .btn:hover { transform: translateY(-2px); }
+        section { padding: 4rem 5%; max-width: 1200px; margin: 0 auto; }
+        h3 { font-size: 2.2rem; margin-bottom: 1.5rem; text-align: center; color: var(--primary); }
+        .about, .quals, .specializations, .content, .contact { background: white; border-radius: 12px; padding: 2rem; margin-bottom: 2rem; box-shadow: 0 4px 15px rgba(0,0,0,0.08); }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; }
+        .card { background: #f1f3f5; padding: 1.5rem; border-radius: 8px; border-left: 4px solid var(--highlight); }
+        .card h4 { margin-bottom: 0.5rem; color: var(--primary); }
+        .images { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; }
+        .images img { max-width: 100%; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        footer { background: var(--primary); color: var(--accent); text-align: center; padding: 2rem; }
+        @media (max-width: 768px) {
+            .hero h2 { font-size: 2.2rem; }
+            header { flex-direction: column; }
+            nav { margin-top: 1rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>EUAN MUTCH</h1>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#qualifications">Qualifications</a>
+            <a href="#specializations">Specializations</a>
+            <a href="#content">Resources</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>New Mindset. New Journey.</h2>
+        <p class="tagline">Stronger Together</p>
+        <p>Certified Personal Trainer & Fitness Specialist based in Livingston, Scotland. Helping people build sustainable fitness through recovery, cognitive health, and lifelong movement.</p>
+        <a href="#contact" class="btn">Work With Me</a>
+        <div style="margin-top: 2rem;">
+            <img src="images/10k-followers.png" alt="10k Followers Milestone" style="max-width: 300px; border-radius: 12px;">
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <h3>About Euan</h3>
+        <p>I'm Euan Mutch, a fully qualified and insured Personal Trainer with a passion for making fitness accessible, especially for those on recovery journeys, older adults, and anyone looking to improve brain health and overall wellbeing.</p>
+        <p style="margin-top: 1rem;">With a Level 3 Diploma in Personal Training and specialized certifications in Exercise Referral, Drug & Alcohol Recovery Fitness, Older Adults & Exercise, and Brain Health & Cognition, I combine evidence-based training with practical, sustainable approaches.</p>
+        <p style="margin-top: 1rem;">Fully insured with £2,000,000 Public & Teacher Liability cover. Proud to have reached 10,000 followers – thank you for being part of the journey!</p>
+    </section>
+
+    <section id="qualifications" class="quals">
+        <h3>Qualifications & Credentials</h3>
+        <div class="grid">
+            <div class="card">
+                <h4>Level 3 Diploma Practitioner in Personal Training (RQF)</h4>
+                <p>Focus Awards • Awarded 21 July 2025 • PureGym Personal Training Academy<br>Certificate No: RQF109062</p>
+            </div>
+            <div class="card">
+                <h4>Level 3 Diploma in Exercise Referral</h4>
+                <p>The Fitness Group Education • Certificate of Achievement</p>
+            </div>
+            <div class="card">
+                <h4>Drug and Alcohol Recovery Fitness Specialist</h4>
+                <p>FitPro • 16 October 2025 • 6 CIMSPA CPD Points</p>
+            </div>
+            <div class="card">
+                <h4>Older Adults & Exercise</h4>
+                <p>FitPro • 22 April 2026 • 3 CIMSPA CPD Points (Endorsed)</p>
+            </div>
+            <div class="card">
+                <h4>Exercise, Brain Health and Cognition</h4>
+                <p>FitPro • 03 February 2026 • 2 CIMSPA CPD Points</p>
+            </div>
+            <div class="card">
+                <h4>Professional Insurance</h4>
+                <p>Instructor Public & Teacher Liability<br>£2,000,000 limit • Valid Aug 2025 – Aug 2026<br>Policy: FP44392861</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="specializations" class="specializations">
+        <h3>Specializations</h3>
+        <div class="grid">
+            <div class="card">
+                <h4>Drug & Alcohol Recovery Fitness</h4>
+                <p>Supportive training designed to aid physical and mental recovery, building strength and healthy habits.</p>
+            </div>
+            <div class="card">
+                <h4>Older Adults Exercise</h4>
+                <p>Safe, effective programmes focused on mobility, strength, balance, and independence.</p>
+            </div>
+            <div class="card">
+                <h4>Brain Health & Cognition</h4>
+                <p>Exercise strategies that support cognitive function, mood, and long-term brain health.</p>
+            </div>
+            <div class="card">
+                <h4>Exercise Referral & General PT</h4>
+                <p>Evidence-based personal training for all goals – from beginner to advanced.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="content" class="content">
+        <h3>Educational Resources</h3>
+        <p style="text-align: center; margin-bottom: 1.5rem;">Examples of practical fitness and nutrition education I share:</p>
+        <div class="images">
+            <img src="images/stay-in-shape.png" alt="How to Stay in Shape When You're Busy" style="max-width: 45%;">
+            <img src="images/overeat-junk.png" alt="Why It's So Easy to Overeat Junk Food" style="max-width: 45%;">
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h3>Get in Touch</h3>
+        <p style="text-align: center; font-size: 1.2rem;">Based in Livingston, Scotland (EH54).</p>
+        <p style="text-align: center; margin-top: 1rem;">Fully insured and ready to help you build a stronger, healthier version of yourself.</p>
+        <p style="text-align: center; margin-top: 2rem; font-weight: bold;">New Mindset. New Journey. Stronger Together.</p>
+        <div style="text-align: center; margin-top: 2rem;">
+            <a href="mailto:contact@euanmutch.fitness" class="btn">Email Me</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Euan Mutch. All rights reserved. | Personal Trainer | Livingston, UK</p>
+    </footer>
+</body>
+</html>
